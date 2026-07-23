@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSA-ASU 2026 — Faculty Groups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #101341;
+    --bg-soft: #171B4E;
+    --card: rgba(241,91,80,0.08);
+    --card-hover: rgba(241,91,80,0.14);
+    --line: rgba(241,91,80,0.28);
+    --gold: #1AA7AF;
+    --gold-dim: #14818A;
+    --text: #F2F3FA;
+    --text-dim: #8B90BE;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background: radial-gradient(120% 140% at 50% -10%, var(--bg-soft) 0%, var(--bg) 55%);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+    padding: 32px 16px 60px;
+  }
+  .wrap{ max-width: 620px; margin: 0 auto; }
+
+  header{ text-align:center; margin-bottom: 36px; padding-top: 8px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+  }
+  .eyebrow::before, .eyebrow::after{
+    content:""; height:1px; width:24px; background: var(--gold-dim); opacity:0.6;
+  }
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size: clamp(28px, 7vw, 40px);
+    line-height: 1.08;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  h1 em{
+    font-style: italic;
+    font-weight: 500;
+    color: var(--gold);
+  }
+  .sub{
+    color: var(--text-dim);
+    font-size: 14.5px;
+    line-height: 1.5;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .list{ display:flex; flex-direction:column; gap: 10px; margin-top: 32px;}
+
+  a.row{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    text-decoration:none;
+    color: var(--text);
+    transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+  }
+  a.row:hover, a.row:active{
+    background: var(--card-hover);
+    border-color: var(--gold-dim);
+    transform: translateY(-1px);
+  }
+  .badge{
+    flex: 0 0 auto;
+    width: 46px; height: 46px;
+    border-radius: 10px;
+    background: rgba(26,167,175,0.12);
+    border: 1px solid rgba(26,167,175,0.4);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono', monospace;
+    font-weight:500;
+    font-size: 12.5px;
+    letter-spacing: 0.02em;
+    color: var(--gold);
+  }
+  .info{ flex:1; min-width:0; }
+  .name{
+    font-family:'Fraunces', serif;
+    font-weight: 600;
+    font-size: 16.5px;
+    line-height:1.25;
+  }
+  .meta{
+    font-size: 12px;
+    color: var(--text-dim);
+    margin-top: 2px;
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing: 0.03em;
+  }
+  .arrow{
+    flex: 0 0 auto;
+    color: var(--gold-dim);
+    font-size: 18px;
+    transform: translateX(0);
+    transition: transform 0.15s ease;
+  }
+  a.row:hover .arrow{ transform: translateX(3px); color: var(--gold); }
+
+  footer{
+    text-align:center;
+    margin-top: 44px;
+    color: var(--text-dim);
+    font-size: 12px;
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing: 0.04em;
+  }
+  footer span{ color: var(--gold-dim); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">SSA · ASU · 2026</div>
+      <h1>Find your <em>faculty</em><br>group</h1>
+      <p class="sub">Sudanese Students Association — Ain Shams University. Tap your faculty below to join its WhatsApp group.</p>
+    </header>
+
+    <div class="list">
+      <a class="row" href="https://chat.whatsapp.com/K7zmBXFXNmg2IRFh6QQ18l?s=sh&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">ART</div>
+        <div class="info"><div class="name">Faculty of Arts</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/FIgCTP9dAgs7OpiWGJXBM2?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">SCI</div>
+        <div class="info"><div class="name">Faculty of Science</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/Ct1L1InVIKPEDY5MVUSRMf?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">PHR</div>
+        <div class="info"><div class="name">Faculty of Pharmacy</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/Cc0KDUrk4rBASOKw70A9T5?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">DNT</div>
+        <div class="info"><div class="name">Faculty of Dentistry</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/G4sFSXmFVrs0cDu5LrIe5J?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">CIS</div>
+        <div class="info"><div class="name">Faculty of Computer &amp; Information Science</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/KmvTdhfUe3L1HljzYFTuQL?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">ALS</div>
+        <div class="info"><div class="name">Faculty of Alsun</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/LNPQ6EEDo286jorKTSNTHm?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">LAW</div>
+        <div class="info"><div class="name">Faculty of Law</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/IoRoBGGW3pr2hYXYTREWAG?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">NUR</div>
+        <div class="info"><div class="name">Faculty of Nursing</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/HBoNuY9jJQR7cfvYKIfl4U?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">ENG</div>
+        <div class="info"><div class="name">Faculty of Engineering</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/K6KrypopzXH3JHZb5HNoSn?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">BUS</div>
+        <div class="info"><div class="name">Faculty of Business</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+      <a class="row" href="https://chat.whatsapp.com/Gyq1gtoi9uI0M8XRvED3Fa?s=sw&p=i&ilr=1" target="_blank" rel="noopener">
+        <div class="badge">MED</div>
+        <div class="info"><div class="name">Faculty of Medicine</div><div class="meta">2026 · SSA-ASU</div></div>
+        <div class="arrow">→</div>
+      </a>
+    </div>
+
+    <footer>Sudanese Students Association · <span>Ain Shams University</span></footer>
+  </div>
+</body>
+</html>
